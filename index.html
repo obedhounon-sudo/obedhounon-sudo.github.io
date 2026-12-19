@@ -1,47 +1,604 @@
-<!doctype html>
-<html lang="fr"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Obed HOUNON (Obed Klein) — Portfolio développeur & créateur numérique</title>
-<meta name="description" content="Portfolio d’Obed HOUNON, alias Obed Klein : développeur web et mobile, créateur de jeux et de projets éducatifs comme Lycée Togo / ÉduAfrica.">
-<meta name="author" content="Obed HOUNON"><meta name="robots" content="index,follow"><meta name="theme-color" content="#101827">
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Obed HOUNON (Obed Klein) — Développeur web, Android & créateur de jeux · Togo</title>
+<meta name="description" content="Portfolio d'Obed HOUNON, alias Obed Klein : développeur indépendant au Togo. Sites web, applications Android, jeux vidéo et solutions éducatives comme ÉduAfrica / Lycée Togo.">
+<meta name="author" content="Obed HOUNON">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0b1020">
 <link rel="canonical" href="https://obedhounon-sudo.github.io/">
-<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Obed HOUNON — Portfolio"><meta property="og:description" content="Découvrez mes projets web, Android, jeux et solutions éducatives."><meta property="og:url" content="https://obedhounon-sudo.github.io/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Obed HOUNON — Portfolio"><meta name="twitter:description" content="Projets web, Android, jeux et solutions éducatives."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23101827%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-size=%2728%27 font-family=%27sans-serif%27 font-weight=%27800%27 text-anchor=%27middle%27 fill=%27%2370e1c4%27%3EOH%3C/text%3E%3C/svg%3E"><script>try{var t=localStorage.getItem("theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches)t="light";if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Obed HOUNON","alternateName":["Obed Klein","@obedklein"],"description":"Développeur indépendant et créateur numérique, créateur de jeux et de projets éducatifs.","url":"https://obedhounon-sudo.github.io/","email":"mailto:obedhounon@gmail.com","sameAs":["https://github.com/obedhounon-sudo","https://obedklein.itch.io/une-vie","https://www.tiktok.com/@eduafrica.app"],"knowsAbout":["Développement web","Android","HTML","CSS","JavaScript","Firebase","Capacitor","Game design","IA appliquée"]}}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="og-image.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Obed HOUNON — Portfolio">
+<meta property="og:title" content="Obed HOUNON — Développeur web, Android & créateur de jeux">
+<meta property="og:description" content="Sites web, applications Android, jeux et outils éducatifs. Découvrez mes projets et décrivez-moi le vôtre.">
+<meta property="og:url" content="https://obedhounon-sudo.github.io/">
+<meta property="og:image" content="https://obedhounon-sudo.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Obed HOUNON — Développeur web, Android & créateur de jeux">
+<meta name="twitter:description" content="Sites web, applications Android, jeux et outils éducatifs.">
+<meta name="twitter:image" content="https://obedhounon-sudo.github.io/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "name": "Obed HOUNON",
+      "alternateName": "Obed Klein",
+      "url": "https://obedhounon-sudo.github.io/",
+      "jobTitle": "Développeur indépendant et créateur numérique",
+      "email": "mailto:obedhounon@gmail.com",
+      "address": { "@type": "PostalAddress", "addressCountry": "TG" },
+      "sameAs": [
+        "https://github.com/obedhounon-sudo",
+        "https://obedklein.itch.io/",
+        "https://www.tiktok.com/@eduafrica.app"
+      ],
+      "knowsAbout": ["Développement web", "Applications Android", "Jeux vidéo", "Firebase", "Capacitor", "Éducation numérique"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "Obed HOUNON — Portfolio",
+      "url": "https://obedhounon-sudo.github.io/",
+      "inLanguage": "fr"
+    }
+  ]
+}
+</script>
+
 <style>
-:root{color-scheme:dark;--bg:#08111f;--panel:#111e30;--text:#eef5ff;--muted:#a9bad0;--line:#263951;--accent:#70e1c4;--accent2:#8bb8ff;--shadow:0 18px 50px #0002}
-[data-theme="light"]{color-scheme:light;--bg:#f3f7fc;--panel:#fff;--text:#142033;--muted:#5a6b80;--line:#dce5ef;--accent:#087f68;--accent2:#245fc2;--shadow:0 18px 50px #17314b12}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .2s,color .2s}a{color:var(--accent);text-underline-offset:4px}a:hover{opacity:.82}.wrap{width:min(1060px,calc(100% - 34px));margin:auto}
-.topbar{display:flex;justify-content:space-between;align-items:center;padding:18px 0}.brand{font-weight:800;color:var(--text);text-decoration:none}.nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.92rem}.nav a{color:var(--muted);text-decoration:none}.theme{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:9px 12px;border-radius:12px;cursor:pointer}
-header{padding:60px 0 64px;background:radial-gradient(ellipse at 75% 0%,color-mix(in srgb,var(--accent2) 20%,transparent),transparent 55%);border-bottom:1px solid var(--line)}.eyebrow{color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}h1{font-size:clamp(2.5rem,8vw,5.2rem);line-height:1.04;letter-spacing:-.06em;margin:.4rem 0}h2{font-size:1.65rem;line-height:1.2;letter-spacing:-.03em;margin:0 0 14px}h3{margin:.25rem 0 .45rem}.lead{font-size:clamp(1.05rem,2vw,1.25rem);max-width:720px;color:var(--muted)}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.btn{display:inline-flex;padding:10px 16px;border:1px solid var(--accent);border-radius:12px;text-decoration:none;font-weight:700}.btn.primary{background:var(--accent);color:var(--bg)}main{padding:36px 0 68px}section{margin-bottom:22px;padding:clamp(20px,4vw,30px);border:1px solid var(--line);border-radius:20px;background:var(--panel);box-shadow:var(--shadow)}p{margin:.55rem 0}.muted{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}.project-card{border:1px solid var(--line);border-radius:16px;padding:20px;background:color-mix(in srgb,var(--panel) 90%,var(--accent2) 10%);display:flex;flex-direction:column}.project-card p{color:var(--muted)}.project-links{margin-top:auto;padding-top:14px;display:flex;gap:14px;flex-wrap:wrap}.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.pill{font-size:.84rem;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.skill{padding:13px;border:1px solid var(--line);border-radius:12px;font-weight:650}.skill small{display:block;color:var(--muted);font-weight:400}.contactlinks{display:flex;gap:12px;flex-wrap:wrap}footer{border-top:1px solid var(--line);padding:22px 0 35px;color:var(--muted);font-size:.9rem}
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:18px 0}.step{counter-increment:s;border:1px solid var(--line);border-radius:14px;padding:16px;background:color-mix(in srgb,var(--panel) 92%,var(--accent2) 8%)}.step::before{content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--bg);font-weight:800;margin-bottom:8px}.step p{color:var(--muted);margin:.2rem 0 0}.offer{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}.offer li{padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-weight:650}.offer small{display:block;color:var(--muted);font-weight:400}
-.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:var(--bg);padding:8px 14px;border-radius:10px;z-index:9;font-weight:700}.skip:focus{left:12px}a:focus-visible,button:focus-visible{outline:3px solid var(--accent2);outline-offset:3px;border-radius:6px}.nav a.active{color:var(--accent);font-weight:700}.btn:hover{transform:translateY(-1px)}.btn{transition:transform .15s}.project-card{transition:transform .2s,border-color .2s}.project-card:hover{transform:translateY(-3px);border-color:var(--accent)}.status{display:inline-block;margin-left:8px;font-size:.72rem;padding:2px 9px;border-radius:999px;border:1px solid var(--accent);color:var(--accent);letter-spacing:0;text-transform:none}.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}.reveal.in{opacity:1;transform:none}
-@media(max-width:620px){.topbar{flex-wrap:wrap;gap:10px}.nav{order:3;width:100%;overflow-x:auto;white-space:nowrap;gap:16px;padding-bottom:4px}header{padding:42px 0}.wrap{width:min(1060px,calc(100% - 26px))}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.reveal{opacity:1;transform:none}}
-</style></head><body><a class="skip" href="#main">Aller au contenu</a>
-<div class="wrap topbar"><a class="brand" href="#">OH<span style="color:var(--accent)">.</span> Portfolio</a><nav class="nav" aria-label="Navigation"><a href="#about">À propos</a><a href="#projects">Projets</a><a href="#services">Services</a><a href="#skills">Compétences</a><a href="#contact">Contact</a></nav><button class="theme" id="themeToggle" aria-label="Changer le thème" type="button">☀️ / 🌙</button></div>
-<header><div class="wrap"><div class="eyebrow">Portfolio personnel · Création numérique</div><h1>Obed HOUNON</h1><p class="lead"><strong>Obed Klein</strong> — Développeur indépendant et créateur numérique. Je transforme des idées en expériences web, mobiles, éducatives et ludiques.</p><div class="actions"><a class="btn primary" href="#projects">Explorer mes projets ↓</a><a class="btn" href="https://github.com/obedhounon-sudo" target="_blank" rel="noopener noreferrer">Mon GitHub ↗</a><a class="btn" href="mailto:obedhounon@gmail.com">Me contacter</a></div></div></header>
-<main class="wrap" id="main">
-<section class="reveal" id="about"><div class="eyebrow">Qui suis-je ?</div><h2>À propos</h2><p>Je suis Obed HOUNON, également connu sous le nom d’Obed Klein. Je m’intéresse au développement logiciel, aux applications mobiles, aux jeux vidéo et aux technologies web.</p><p>J’aime apprendre en construisant, tester de nouvelles idées et faire évoluer mes projets vers des outils utiles et accessibles. Les outils d’IA m’assistent parfois dans la création ; je garde une démarche de vérification et d’amélioration.</p></section>
-<section class="reveal" id="projects"><div class="eyebrow">Portfolio</div><h2>Mes projets</h2><div class="cards">
-<article class="project-card"><div class="eyebrow">Jeu vidéo · Android & Web</div><h3>Une Vie</h3><p>Jeu de simulation de vie où les décisions du joueur façonnent son parcours au fil des années, avec progression, choix et événements.</p><div class="pillrow"><span class="pill">HTML/CSS</span><span class="pill">JavaScript</span><span class="pill">Capacitor</span></div><div class="project-links"><a href="https://obedklein.itch.io/une-vie" target="_blank" rel="noopener noreferrer">Découvrir sur itch.io ↗</a><a href="https://github.com/obedhounon-sudo/Une-vie" target="_blank" rel="noopener noreferrer">Code GitHub ↗</a></div></article>
-<article class="project-card"><div class="eyebrow">Éducation · Web & Android</div><h3>Lycée Togo / ÉduAfrica <span class="status">En ligne</span></h3><p>Plateforme éducative pour retrouver cours, épreuves, quiz et outils de révision adaptés au programme scolaire togolais.</p><div class="pillrow"><span class="pill">Android</span><span class="pill">Web</span><span class="pill">Firebase</span><span class="pill">Éducation</span></div><div class="project-links"><a href="https://lycee-togo.web.app/" target="_blank" rel="noopener noreferrer">Ouvrir la plateforme ↗</a><a href="https://github.com/obedhounon-sudo/publication-apk/releases/latest" target="_blank" rel="noopener noreferrer">Télécharger l’APK Android ↗</a><a href="https://www.tiktok.com/@eduafrica.app" target="_blank" rel="noopener noreferrer">TikTok @eduafrica.app ↗</a></div></article>
-</div></section>
-<section class="reveal" id="services"><div class="eyebrow">Services · Sur mesure</div><h2>Vous avez une idée ? Je lui donne vie.</h2><p>Décrivez-moi votre projet, même en quelques phrases : je le transforme en site web, application ou jeu que vous pouvez utiliser et partager.</p>
-<ul class="offer"><li>Site web &amp; page de présentation<small>Portfolio, commerce, association, événement</small></li><li>Application Android<small>Du prototype à l’APK installable</small></li><li>Jeu vidéo<small>Web et mobile, de l’idée au prototype jouable</small></li><li>Outil éducatif<small>Cours, quiz, révision, suivi</small></li></ul>
-<div class="steps"><div class="step"><h3>Vous décrivez</h3><p>Votre idée, votre public et ce que vous voulez obtenir.</p></div><div class="step"><h3>On précise</h3><p>Nous fixons ensemble ce qui est réalisable et par quoi commencer.</p></div><div class="step"><h3>Je construis</h3><p>Vous voyez l’avancement et pouvez demander des ajustements.</p></div><div class="step"><h3>Vous recevez</h3><p>Votre projet en ligne ou installable, avec les explications pour l’utiliser.</p></div></div>
-<p class="muted">Le budget et les délais dépendent de votre projet : écrivez-moi pour recevoir une réponse adaptée.</p>
-<div class="contactlinks"><a class="btn primary" href="mailto:obedhounon@gmail.com?subject=Mon%20projet&amp;body=Bonjour%20Obed%2C%0A%0AVoici%20mon%20projet%20%3A%0A-%20Ce%20que%20je%20veux%20cr%C3%A9er%20%3A%0A-%20Pour%20qui%20%3A%0A-%20Date%20souhait%C3%A9e%20%3A%0A" >Décrire mon projet par e-mail</a><a class="btn" href="https://wa.me/22899585756?text=Bonjour%20Obed%2C%20j%E2%80%99ai%20un%20projet%20%C3%A0%20vous%20pr%C3%A9senter." target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div></section>
-<section class="reveal" id="skills"><div class="eyebrow">Technologies & domaines</div><h2>Compétences en développement</h2><div class="skills"><div class="skill">HTML & CSS<small>Interfaces web</small></div><div class="skill">JavaScript<small>Interactions et logique</small></div><div class="skill">Android<small>Applications mobiles</small></div><div class="skill">Firebase<small>Backend et données</small></div><div class="skill">Capacitor<small>Web vers mobile</small></div><div class="skill">Game design<small>Systèmes de jeu</small></div><div class="skill">IA appliquée<small>Assistance créative</small></div><div class="skill">Git & GitHub<small>Code et versions</small></div></div><p class="muted">Domaines de pratique et d’apprentissage, sans prétendre à des certifications non obtenues.</p></section>
-<section class="reveal" id="contact"><div class="eyebrow">Échangeons</div><h2>Contact & profils</h2><p>Une question, une idée ou une collaboration autour d’un projet numérique ? Pour un projet à réaliser, voir aussi <a href="#services">mes services</a>.</p><div class="contactlinks"><a class="btn primary" href="mailto:obedhounon@gmail.com">Envoyer un e-mail</a><a class="btn" href="https://github.com/obedhounon-sudo" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="btn" href="https://www.tiktok.com/@eduafrica.app" target="_blank" rel="noopener noreferrer">TikTok ÉduAfrica ↗</a><a class="btn" href="https://obedklein.itch.io/une-vie" target="_blank" rel="noopener noreferrer">itch.io ↗</a></div></section>
-</main><footer><div class="wrap">© <span id="year"></span> Obed HOUNON · Obed Klein</div></footer>
+:root{
+  --bg:#0b1020; --bg2:#10172b; --card:#131b33; --card2:#18223f;
+  --text:#e8ecf8; --muted:#9aa6c4; --line:rgba(255,255,255,.09);
+  --brand:#6ee7b7; --brand2:#60a5fa; --accent:#f59e0b;
+  --grad:linear-gradient(135deg,#6ee7b7,#60a5fa);
+  --shadow:0 10px 40px rgba(0,0,0,.35);
+  --radius:20px;
+}
+:root[data-theme="light"]{
+  --bg:#f6f8fc; --bg2:#eef2f9; --card:#ffffff; --card2:#f1f5fb;
+  --text:#0f172a; --muted:#52607d; --line:rgba(15,23,42,.1);
+  --brand:#059669; --brand2:#2563eb; --accent:#d97706;
+  --grad:linear-gradient(135deg,#10b981,#2563eb);
+  --shadow:0 10px 30px rgba(15,23,42,.1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{max-width:100%;display:block}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+section{padding:84px 0;position:relative}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:10px}
+h2{font-size:clamp(1.7rem,4.5vw,2.5rem);line-height:1.15;margin-bottom:14px;letter-spacing:-.02em}
+.lead{color:var(--muted);max-width:640px;font-size:1.05rem}
+.skip{position:absolute;left:-999px;top:8px;background:var(--brand);color:#04130d;padding:10px 14px;border-radius:10px;z-index:200}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--brand2);outline-offset:3px;border-radius:8px}
+
+/* Progress bar */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:150}
+
+/* Nav */
+header.nav{position:fixed;inset:0 0 auto 0;z-index:100;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:1.15rem;display:flex;align-items:center;gap:10px}
+.logo i{font-style:normal;display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--grad);color:#04130d;font-size:.9rem;font-weight:900}
+nav ul{display:flex;gap:6px;list-style:none;align-items:center}
+nav a.l{padding:8px 12px;border-radius:10px;color:var(--muted);font-weight:600;font-size:.93rem;transition:.2s}
+nav a.l:hover,nav a.l.active{color:var(--text);background:var(--card)}
+.icon-btn{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;font-size:1.05rem;display:grid;place-items:center}
+.burger{display:none}
+@media(max-width:820px){
+  .burger{display:grid}
+  nav ul{position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);padding:12px 16px 18px;border-bottom:1px solid var(--line);display:none}
+  nav ul.open{display:flex}
+  nav a.l{padding:13px 14px;font-size:1rem}
+}
+
+/* Hero */
+.hero{padding:140px 0 70px;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(90px);opacity:.35;z-index:0}
+.hero::before{width:380px;height:380px;background:#6ee7b7;top:-80px;left:-120px}
+.hero::after{width:340px;height:340px;background:#60a5fa;bottom:-100px;right:-80px}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);padding:7px 14px;border-radius:99px;font-size:.84rem;color:var(--muted);margin-bottom:20px}
+.dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+h1{font-size:clamp(2.3rem,7vw,4.2rem);line-height:1.05;letter-spacing:-.035em;margin-bottom:14px}
+h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(1.05rem,2.6vw,1.35rem);color:var(--muted);min-height:2em;margin-bottom:18px}
+.role b{color:var(--text)}
+.caret{display:inline-block;width:2px;height:1.1em;background:var(--brand);vertical-align:text-bottom;margin-left:3px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p.sub{color:var(--muted);max-width:560px;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:14px;font-weight:700;font-size:.98rem;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;font-family:inherit}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.primary{background:var(--grad);color:#04130d;border:0}
+.btn.wa{background:#25d366;color:#04200f;border:0}
+.btn.sm{padding:9px 14px;font-size:.88rem;border-radius:11px}
+.hero-card{background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:28px;padding:28px;box-shadow:var(--shadow);text-align:center}
+.avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 16px;background:var(--grad);display:grid;place-items:center;font-size:2.6rem;font-weight:900;color:#04130d;letter-spacing:-.04em}
+.hero-card h3{font-size:1.2rem}
+.hero-card .loc{color:var(--muted);font-size:.92rem;margin-bottom:16px}
+.mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:6px}
+.mini-stats div{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:12px 6px}
+.mini-stats strong{display:block;font-size:1.35rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mini-stats span{font-size:.74rem;color:var(--muted)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:110px}}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;margin-top:28px}
+.about-grid p{color:var(--muted);margin-bottom:14px}
+.about-grid p strong{color:var(--text)}
+.values{display:grid;gap:12px}
+.value{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.value .e{font-size:1.5rem}
+.value h3{font-size:1rem;margin-bottom:2px}
+.value p{font-size:.9rem;margin:0}
+@media(max-width:820px){.about-grid{grid-template-columns:1fr}}
+
+/* Projects */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 26px}
+.chip{padding:9px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--muted);font-weight:600;font-size:.9rem;cursor:pointer;font-family:inherit;transition:.2s}
+.chip:hover{color:var(--text)}
+.chip.on{background:var(--grad);color:#04130d;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:22px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.proj:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--brand) 50%,transparent)}
+.proj.hide{display:none}
+.proj.feat{grid-column:span 2}
+@media(max-width:760px){.proj.feat{grid-column:auto}}
+.cover{height:170px;position:relative;display:grid;place-items:center;overflow:hidden}
+.proj.feat .cover{height:210px}
+.cover .big{font-size:4.2rem;filter:drop-shadow(0 8px 18px rgba(0,0,0,.35));transition:transform .4s}
+.proj:hover .cover .big{transform:scale(1.12) rotate(-4deg)}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.c1{background:linear-gradient(135deg,#7c3aed,#ec4899)}
+.c2{background:linear-gradient(135deg,#059669,#0ea5e9)}
+.c3{background:linear-gradient(135deg,#0f172a,#334155 60%,#7c3aed)}
+.c4{background:linear-gradient(135deg,#f59e0b,#ef4444)}
+.c5{background:linear-gradient(135deg,#2563eb,#06b6d4)}
+.c6{background:linear-gradient(135deg,#ca8a04,#b45309)}
+.c7{background:linear-gradient(135deg,#16a34a,#84cc16)}
+.status{position:absolute;top:12px;right:12px;font-size:.74rem;font-weight:800;padding:5px 11px;border-radius:99px;background:rgba(0,0,0,.55);color:#fff;backdrop-filter:blur(6px);z-index:2}
+.status.live{background:#16a34a}
+.status.proto{background:#d97706}
+.status.wip{background:#2563eb}
+.body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.kind{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.body h3{font-size:1.3rem;letter-spacing:-.01em}
+.body p{color:var(--muted);font-size:.95rem}
+.facts{list-style:none;display:grid;gap:5px;font-size:.88rem;color:var(--muted)}
+.facts li::before{content:"▸ ";color:var(--brand)}
+.facts b{color:var(--text)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:.76rem;padding:4px 10px;border-radius:99px;background:var(--bg2);border:1px solid var(--line);color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
+
+/* Services */
+.services{background:var(--bg2)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin:30px 0}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.svc .e{font-size:2rem;margin-bottom:8px}
+.svc h3{font-size:1.1rem;margin-bottom:4px}
+.svc p{color:var(--muted);font-size:.93rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:s;margin-top:34px}
+.step{position:relative;padding:22px 20px 20px;border:1px dashed var(--line);border-radius:var(--radius);counter-increment:s}
+.step::before{content:counter(s);position:absolute;top:-16px;left:18px;width:32px;height:32px;border-radius:50%;background:var(--grad);color:#04130d;font-weight:900;display:grid;place-items:center}
+.step h4{margin-bottom:4px}
+.step p{color:var(--muted);font-size:.92rem}
+.note{color:var(--muted);font-size:.92rem;margin:26px 0 18px}
+
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:30px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.skill .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:10px}
+.skill h3{font-size:1rem}
+.skill small{color:var(--muted);font-size:.78rem;white-space:nowrap}
+.skill p{color:var(--muted);font-size:.88rem;margin-bottom:10px}
+.bar{height:7px;border-radius:99px;background:var(--bg2);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--grad);border-radius:99px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.honest{margin-top:22px;color:var(--muted);font-size:.9rem}
+
+/* Contact */
+.contact-box{background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:32px;padding:clamp(26px,5vw,54px);text-align:center;box-shadow:var(--shadow)}
+.contact-box .lead{margin:0 auto 26px}
+.contact-box .cta{justify-content:center}
+.socials{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
+.socials a{padding:9px 16px;border-radius:99px;border:1px solid var(--line);background:var(--bg2);color:var(--muted);font-weight:600;font-size:.9rem;transition:.2s}
+.socials a:hover{color:var(--text);border-color:var(--brand)}
+footer{padding:30px 0 90px;text-align:center;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+
+/* Floating */
+.fab{position:fixed;right:16px;bottom:16px;z-index:90;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.fab a,.fab button{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;border:0;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35);font-size:1.5rem;transition:transform .2s}
+.fab a:hover,.fab button:hover{transform:scale(1.08)}
+.fab .wa{background:#25d366;color:#04200f}
+.fab .top{background:var(--card);color:var(--text);border:1px solid var(--line);width:44px;height:44px;font-size:1.1rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .2s}
+.fab .top.show{opacity:1;pointer-events:auto}
+
+.toast{position:fixed;left:50%;bottom:86px;transform:translate(-50%,20px);background:var(--text);color:var(--bg);padding:11px 18px;border-radius:12px;font-weight:700;font-size:.9rem;opacity:0;transition:.3s;z-index:300;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Accueil"><i>OH</i><span>Obed Hounon</span></a>
+    <nav aria-label="Navigation principale">
+      <ul id="menu">
+        <li><a class="l" href="#about">À propos</a></li>
+        <li><a class="l" href="#projects">Projets</a></li>
+        <li><a class="l" href="#services">Services</a></li>
+        <li><a class="l" href="#skills">Compétences</a></li>
+        <li><a class="l" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div style="display:flex;gap:8px">
+      <button class="icon-btn" id="theme" aria-label="Changer le thème clair/sombre" title="Thème">🌙</button>
+      <button class="icon-btn burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="badge"><span class="dot"></span> Disponible pour de nouveaux projets</div>
+      <h1>Salut, je suis <span class="g">Obed Hounon</span></h1>
+      <p class="role">Je crée <b id="typed"></b><span class="caret" aria-hidden="true"></span></p>
+      <p class="sub">Alias <strong>Obed Klein</strong>. Développeur indépendant basé au Togo : je transforme des idées en sites web, applications Android, jeux et outils éducatifs que vous pouvez utiliser et partager.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">Voir mes projets ↓</a>
+        <a class="btn wa" href="https://wa.me/22899585756?text=Bonjour%20Obed%2C%20j%E2%80%99ai%20vu%20ton%20portfolio%20et%20j%E2%80%99ai%20un%20projet." target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a class="btn" href="https://github.com/obedhounon-sudo" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="Aperçu">
+      <div class="avatar" aria-hidden="true">OH</div>
+      <h3>Obed HOUNON</h3>
+      <p class="loc">📍 Togo · Francophone</p>
+      <div class="mini-stats">
+        <div><strong data-count="7">0</strong><span>projets</span></div>
+        <div><strong data-count="3">0</strong><span>plateformes</span></div>
+        <div><strong data-count="2">0</strong><span>en ligne</span></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <span class="eyebrow rv">Qui suis-je ?</span>
+    <h2 class="rv">Apprendre en construisant</h2>
+    <div class="about-grid">
+      <div class="rv">
+        <p>Je suis <strong>Obed HOUNON</strong>, également connu sous le nom d'<strong>Obed Klein</strong>. Je m'intéresse au développement logiciel, aux applications mobiles, aux jeux vidéo et aux technologies web.</p>
+        <p>Je travaille entièrement <strong>depuis mon téléphone</strong> : GitHub, compilation automatique d'APK, déploiement en ligne. Cette contrainte m'a appris à construire des projets légers, rapides et accessibles, y compris avec peu de connexion et sans budget.</p>
+        <p>Je suis une démarche simple : tester une idée, la publier, recueillir des retours et l'améliorer. J'utilise l'IA comme un outil d'assistance ; je garde la main sur les choix, la vérification et l'amélioration de chaque projet.</p>
+      </div>
+      <div class="values rv">
+        <div class="value"><span class="e">🌍</span><div><h3>Utile localement</h3><p>Des outils pensés pour le contexte togolais : programme scolaire, mobile d'abord, coûts réduits.</p></div></div>
+        <div class="value"><span class="e">⚡</span><div><h3>Rapide à tester</h3><p>Un prototype jouable ou cliquable vite, puis on itère ensemble.</p></div></div>
+        <div class="value"><span class="e">🤝</span><div><h3>Transparent</h3><p>Vous voyez l'avancement et vous comprenez comment utiliser ce que je livre.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" style="background:var(--bg2)">
+  <div class="wrap">
+    <span class="eyebrow rv">Réalisations</span>
+    <h2 class="rv">Mes projets</h2>
+    <p class="lead rv">Des projets réels, à différents stades : en ligne, prototype ou en développement. Le statut est toujours indiqué.</p>
+
+    <div class="filters rv" role="group" aria-label="Filtrer les projets">
+      <button class="chip on" data-f="all">Tous</button>
+      <button class="chip" data-f="jeu">🎮 Jeux</button>
+      <button class="chip" data-f="edu">🎓 Éducation</button>
+      <button class="chip" data-f="app">📱 Applications</button>
+    </div>
+
+    <div class="grid" id="grid">
+
+      <article class="proj feat rv" data-cat="edu app">
+        <div class="cover c2"><span class="status live">● En ligne</span><span class="big" aria-hidden="true">🎓</span><img src="assets/eduafrica.jpg" alt="Capture de ÉduAfrica / Lycée Togo" loading="lazy" onerror="this.remove()"></div>
+        <div class="body">
+          <span class="kind">Éducation · Web & Android</span>
+          <h3>Lycée Togo / ÉduAfrica</h3>
+          <p>Plateforme pour les lycéens togolais : cours, épreuves, quiz corrigés automatiquement et outils de révision, adaptés au programme du Togo.</p>
+          <ul class="facts">
+            <li><b>Problème :</b> trouver facilement cours et épreuves fiables depuis un téléphone.</li>
+            <li><b>Ce que j'ai fait :</b> conception, développement web et APK Android, espace d'administration pour publier le contenu.</li>
+            <li><b>Cible :</b> élèves de la seconde à la terminale (série D en priorité).</li>
+          </ul>
+          <div class="tags"><span>Web</span><span>Android</span><span>Firebase</span><span>Éducation</span></div>
+          <div class="links">
+            <a class="btn sm primary" href="https://lycee-togo.web.app/" target="_blank" rel="noopener">Ouvrir la plateforme ↗</a>
+            <a class="btn sm" href="https://github.com/obedhounon-sudo/publication-apk/releases/latest" target="_blank" rel="noopener">APK Android ↗</a>
+            <a class="btn sm" href="https://www.tiktok.com/@eduafrica.app" target="_blank" rel="noopener">TikTok ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj feat rv" data-cat="jeu app">
+        <div class="cover c1"><span class="status live">● Jouable</span><span class="big" aria-hidden="true">🧬</span><img src="assets/une-vie.jpg" alt="Capture du jeu Une Vie" loading="lazy" onerror="this.remove()"></div>
+        <div class="body">
+          <span class="kind">Jeu vidéo · Android & Web</span>
+          <h3>Une Vie</h3>
+          <p>Jeu de simulation de vie : vos décisions façonnent votre parcours au fil des années, avec progression, choix et événements.</p>
+          <ul class="facts">
+            <li><b>Plateformes :</b> navigateur (itch.io), Android, également présent sur Astrocade.</li>
+            <li><b>Ce que j'ai fait :</b> game design, développement, mises à jour régulières, promotion en vidéos courtes.</li>
+          </ul>
+          <div class="tags"><span>HTML/CSS</span><span>JavaScript</span><span>Capacitor</span><span>Game design</span></div>
+          <div class="links">
+            <a class="btn sm primary" href="https://obedklein.itch.io/une-vie" target="_blank" rel="noopener">Jouer sur itch.io ↗</a>
+            <a class="btn sm" href="https://github.com/obedhounon-sudo/Une-vie" target="_blank" rel="noopener">Code GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj rv" data-cat="jeu">
+        <div class="cover c3"><span class="status proto">◐ Game jam</span><span class="big" aria-hidden="true">🗡️</span><img src="assets/profondeurs.jpg" alt="Capture de Les Profondeurs" loading="lazy" onerror="this.remove()"></div>
+        <div class="body">
+          <span class="kind">Jeu · Metroidvania HTML5</span>
+          <h3>Les Profondeurs</h3>
+          <p>Metroidvania tactile conçu pour une game jam sur itch.io : exploration, ambiance sombre, jouable directement sur téléphone.</p>
+          <div class="tags"><span>HTML5</span><span>Canvas</span><span>Tactile</span></div>
+          <div class="links"><a class="btn sm" href="https://obedklein.itch.io/" target="_blank" rel="noopener">Mon profil itch.io ↗</a></div>
+        </div>
+      </article>
+
+      <article class="proj rv" data-cat="app">
+        <div class="cover c5"><span class="status wip">◌ En développement</span><span class="big" aria-hidden="true">🌐</span><img src="assets/worldsync.jpg" alt="Capture de WORLDSYNC" loading="lazy" onerror="this.remove()"></div>
+        <div class="body">
+          <span class="kind">Plateforme communautaire</span>
+          <h3>WORLDSYNC</h3>
+          <p>Plateforme communautaire web et Android avec comptes et données en temps réel. Dépôt privé, en construction.</p>
+          <div class="tags"><span>React</span><span>Vite</span><span>Supabase</span><span>Capacitor</span></div>
+        </div>
+      </article>
+
+      <article class="proj rv" data-cat="app jeu">
+        <div class="cover c4"><span class="status wip">◌ En développement</span><span class="big" aria-hidden="true">🔥</span><img src="assets/tournoiff.jpg" alt="Capture de TournoiFF" loading="lazy" onerror="this.remove()"></div>
+        <div class="body">
+          <span class="kind">Application · Esport mobile</span>
+          <h3>TournoiFF</h3>
+          <p>Gestionnaire de tournois Free Fire : inscription des équipes (nom, logo, UID des joueurs), saisie des résultats par l'organisateur et classement.</p>
+          <div class="tags"><span>Flutter</span><span>Firebase</span><span>Android</span></div>
+        </div>
+      </article>
+
+      <article class="proj rv" data-cat="app">
+        <div class="cover c6"><span class="status proto">◐ Prototype</span><span class="big" aria-hidden="true">🥖</span><img src="assets/recus.jpg" alt="Capture de l'application de reçus" loading="lazy" onerror="this.remove()"></div>
+        <div class="body">
+          <span class="kind">Application · Commerce</span>
+          <h3>Reçus pour boulangerie</h3>
+          <p>Application de reçus conçue pour la boulangerie de ma maman : produits et prix, reçu à imprimer ou partager, historique des ventes, logo du commerce.</p>
+          <div class="tags"><span>Web</span><span>Mobile & tablette</span><span>Impression</span></div>
+        </div>
+      </article>
+
+      <article class="proj rv" data-cat="jeu">
+        <div class="cover c7"><span class="status proto">◐ Prototype</span><span class="big" aria-hidden="true">🏙️</span><img src="assets/city.jpg" alt="Capture du jeu de construction de ville" loading="lazy" onerror="this.remove()"></div>
+        <div class="body">
+          <span class="kind">Jeu · Gestion & construction</span>
+          <h3>City Builder</h3>
+          <p>Jeu de construction de ville inspiré de SimCity : services, objectifs, devises et vue 3D en cours d'exploration.</p>
+          <div class="tags"><span>JavaScript</span><span>3D</span><span>GitHub</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services">
+  <div class="wrap">
+    <span class="eyebrow rv">Services · Sur mesure</span>
+    <h2 class="rv">Vous avez une idée ? Je lui donne vie.</h2>
+    <p class="lead rv">Décrivez-moi votre projet, même en quelques phrases : je le transforme en site, application ou jeu que vous pouvez utiliser et partager.</p>
+
+    <div class="svc-grid">
+      <div class="svc rv"><div class="e">🌐</div><h3>Site web & page de présentation</h3><p>Portfolio, commerce, association, événement : rapide, adapté au mobile.</p></div>
+      <div class="svc rv"><div class="e">📱</div><h3>Application Android</h3><p>Du prototype à l'APK installable, avec compte utilisateur et données en ligne si besoin.</p></div>
+      <div class="svc rv"><div class="e">🎮</div><h3>Jeu vidéo</h3><p>Web et mobile, de l'idée au prototype jouable.</p></div>
+      <div class="svc rv"><div class="e">🎓</div><h3>Outil éducatif</h3><p>Cours, quiz corrigés automatiquement, révision, suivi des élèves.</p></div>
+    </div>
+
+    <h3 class="rv" style="margin-top:44px">Comment ça se passe</h3>
+    <div class="steps">
+      <div class="step rv"><h4>Vous décrivez</h4><p>Votre idée, votre public et ce que vous voulez obtenir.</p></div>
+      <div class="step rv"><h4>On précise</h4><p>Nous fixons ce qui est réalisable et par quoi commencer.</p></div>
+      <div class="step rv"><h4>Je construis</h4><p>Vous voyez l'avancement et pouvez demander des ajustements.</p></div>
+      <div class="step rv"><h4>Vous recevez</h4><p>Votre projet en ligne ou installable, avec les explications pour l'utiliser.</p></div>
+    </div>
+
+    <p class="note rv">Le budget et les délais dépendent de votre projet : écrivez-moi pour recevoir une réponse adaptée.</p>
+    <div class="cta rv">
+      <a class="btn primary" href="mailto:obedhounon@gmail.com?subject=Mon%20projet&body=Bonjour%20Obed%2C%0A%0AVoici%20mon%20projet%20%3A%0A-%20Ce%20que%20je%20veux%20cr%C3%A9er%20%3A%0A-%20Pour%20qui%20%3A%0A-%20Date%20souhait%C3%A9e%20%3A%0A">✉️ Décrire mon projet par e-mail</a>
+      <a class="btn wa" href="https://wa.me/22899585756?text=Bonjour%20Obed%2C%20j%E2%80%99ai%20un%20projet%20%C3%A0%20vous%20pr%C3%A9senter." target="_blank" rel="noopener">💬 WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <span class="eyebrow rv">Technologies & domaines</span>
+    <h2 class="rv">Compétences</h2>
+    <p class="lead rv">Ce que j'utilise réellement dans mes projets. Les niveaux sont indicatifs : ils reflètent mon expérience pratique, pas des certifications.</p>
+    <div class="skills">
+      <div class="skill rv"><div class="top"><h3>HTML & CSS</h3><small>Avancé</small></div><p>Interfaces responsives, thèmes clair/sombre, animations.</p><div class="bar"><i data-w="85"></i></div></div>
+      <div class="skill rv"><div class="top"><h3>JavaScript</h3><small>Avancé</small></div><p>Interactions, logique de jeu, applications web.</p><div class="bar"><i data-w="80"></i></div></div>
+      <div class="skill rv"><div class="top"><h3>Android</h3><small>Intermédiaire</small></div><p>APK via Capacitor et Flutter, compilation GitHub Actions.</p><div class="bar"><i data-w="70"></i></div></div>
+      <div class="skill rv"><div class="top"><h3>Firebase & Supabase</h3><small>Intermédiaire</small></div><p>Authentification, base de données, hébergement.</p><div class="bar"><i data-w="68"></i></div></div>
+      <div class="skill rv"><div class="top"><h3>Game design</h3><small>Intermédiaire</small></div><p>Systèmes de progression, événements, équilibrage.</p><div class="bar"><i data-w="72"></i></div></div>
+      <div class="skill rv"><div class="top"><h3>Git & GitHub</h3><small>Intermédiaire</small></div><p>Versions, dépôts, publication de releases.</p><div class="bar"><i data-w="70"></i></div></div>
+      <div class="skill rv"><div class="top"><h3>IA appliquée</h3><small>Au quotidien</small></div><p>Assistance à la création, toujours vérifiée et corrigée.</p><div class="bar"><i data-w="75"></i></div></div>
+      <div class="skill rv"><div class="top"><h3>Promotion & vidéo courte</h3><small>En apprentissage</small></div><p>Contenus TikTok / Shorts pour faire connaître mes projets.</p><div class="bar"><i data-w="55"></i></div></div>
+    </div>
+    <p class="honest rv">Domaines de pratique et d'apprentissage, sans prétendre à des certifications non obtenues.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="contact-box rv">
+      <span class="eyebrow">Échangeons</span>
+      <h2>Parlons de votre projet</h2>
+      <p class="lead">Une question, une idée ou une collaboration autour d'un projet numérique ? Je réponds en général rapidement sur WhatsApp.</p>
+      <div class="cta">
+        <a class="btn wa" href="https://wa.me/22899585756?text=Bonjour%20Obed%2C%20j%E2%80%99ai%20un%20projet%20%C3%A0%20vous%20pr%C3%A9senter." target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a class="btn primary" href="mailto:obedhounon@gmail.com">✉️ Envoyer un e-mail</a>
+        <button class="btn" id="copy" type="button">📋 Copier mon e-mail</button>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/obedhounon-sudo" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://obedklein.itch.io/" target="_blank" rel="noopener">itch.io ↗</a>
+        <a href="https://www.tiktok.com/@eduafrica.app" target="_blank" rel="noopener">TikTok ÉduAfrica ↗</a>
+        <a href="https://lycee-togo.web.app/" target="_blank" rel="noopener">ÉduAfrica ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year">2026</span> Obed HOUNON · Obed Klein — Fait avec soin au Togo 🇹🇬</div>
+</footer>
+
+<div class="fab">
+  <button class="top" id="toTop" aria-label="Remonter en haut">↑</button>
+  <a class="wa" href="https://wa.me/22899585756?text=Bonjour%20Obed%2C%20j%E2%80%99ai%20vu%20ton%20portfolio." target="_blank" rel="noopener" aria-label="Me contacter sur WhatsApp">💬</a>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite">E-mail copié ✔</div>
+
 <script>
-document.getElementById('year').textContent=new Date().getFullYear();
-const root=document.documentElement,toggle=document.getElementById('themeToggle');
-function applyTheme(t){root.dataset.theme=t;root.style.colorScheme=t;toggle.setAttribute('aria-pressed',String(t==='light'));toggle.textContent=t==='light'?'🌙 Sombre':'☀️ Clair'}
-applyTheme(root.dataset.theme||'dark');
-toggle.addEventListener('click',()=>{const n=root.dataset.theme==='light'?'dark':'light';applyTheme(n);try{localStorage.setItem('theme',n)}catch(e){}});
-const links=[...document.querySelectorAll('.nav a')];
-if('IntersectionObserver' in window){
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');const id=e.target.id;links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+id))}}),{rootMargin:'-30% 0px -50% 0px',threshold:0});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-}else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
-</script></body></html>
+(function(){
+  var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+  var root=document.documentElement;
+
+  /* Thème (mémorisé, sinon préférence système) */
+  var saved=null; try{saved=localStorage.getItem('theme')}catch(e){}
+  var prefLight=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches;
+  function setTheme(t){
+    root.setAttribute('data-theme',t);
+    $('#theme').textContent=t==='dark'?'🌙':'☀️';
+    var m=$('meta[name="theme-color"]'); if(m) m.setAttribute('content',t==='dark'?'#0b1020':'#f6f8fc');
+    try{localStorage.setItem('theme',t)}catch(e){}
+  }
+  setTheme(saved||(prefLight?'light':'dark'));
+  $('#theme').addEventListener('click',function(){setTheme(root.getAttribute('data-theme')==='dark'?'light':'dark')});
+
+  /* Menu mobile */
+  var menu=$('#menu'), burger=$('#burger');
+  burger.addEventListener('click',function(){
+    var o=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',o);
+    burger.textContent=o?'✕':'☰';
+  });
+  $$('#menu a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.textContent='☰'})});
+
+  /* Texte qui s'écrit */
+  var words=['des sites web rapides','des applications Android','des jeux à jouer partout','des outils éducatifs utiles'];
+  var el=$('#typed'), wi=0, ci=0, del=false;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce){el.textContent=words[0]}
+  else(function tick(){
+    var w=words[wi];
+    el.textContent=w.slice(0,ci);
+    if(!del&&ci===w.length){del=true;return setTimeout(tick,1600)}
+    if(del&&ci===0){del=false;wi=(wi+1)%words.length}
+    ci+=del?-1:1;
+    setTimeout(tick,del?28:55);
+  })();
+
+  /* Apparition au scroll + barres de compétences + compteurs */
+  function countUp(n){
+    var t=+n.dataset.count,s=null;
+    function f(ts){s=s||ts;var p=Math.min((ts-s)/900,1);n.textContent=Math.round(t*p);if(p<1)requestAnimationFrame(f)}
+    requestAnimationFrame(f);
+  }
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      e.target.classList.add('in');
+      $$('.bar i',e.target).forEach(function(b){b.style.width=b.dataset.w+'%'});
+      io.unobserve(e.target);
+    });
+  },{threshold:.12});
+  $$('.rv').forEach(function(x){io.observe(x)});
+  var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){countUp(e.target);io2.unobserve(e.target)}})});
+  $$('[data-count]').forEach(function(n){io2.observe(n)});
+
+  /* Filtre des projets */
+  $$('.chip').forEach(function(c){
+    c.addEventListener('click',function(){
+      $$('.chip').forEach(function(x){x.classList.remove('on')}); c.classList.add('on');
+      var f=c.dataset.f;
+      $$('.proj').forEach(function(p){
+        var ok=f==='all'||p.dataset.cat.split(' ').indexOf(f)>-1;
+        p.classList.toggle('hide',!ok);
+        if(ok)p.classList.add('in');
+      });
+    });
+  });
+
+  /* Lien actif, progression, bouton haut */
+  var secs=$$('main section[id]'), links=$$('#menu a.l');
+  var bar=$('#progress'), top=$('#toTop');
+  function onScroll(){
+    var h=document.documentElement, y=h.scrollTop||document.body.scrollTop;
+    bar.style.width=(y/(h.scrollHeight-h.clientHeight)*100)+'%';
+    top.classList.toggle('show',y>500);
+    var cur='';
+    secs.forEach(function(s){if(s.getBoundingClientRect().top<140)cur=s.id});
+    links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+cur)});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+
+  /* Copier l'e-mail */
+  $('#copy').addEventListener('click',function(){
+    var mail='obedhounon@gmail.com', t=$('#toast');
+    function ok(){t.textContent='E-mail copié ✔';t.classList.add('show');setTimeout(function(){t.classList.remove('show')},1800)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(mail).then(ok,function(){t.textContent=mail;t.classList.add('show');setTimeout(function(){t.classList.remove('show')},3000)})}
+    else{t.textContent=mail;t.classList.add('show');setTimeout(function(){t.classList.remove('show')},3000)}
+  });
+
+  $('#year').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
