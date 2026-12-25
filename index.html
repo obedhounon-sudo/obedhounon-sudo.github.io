@@ -239,8 +239,52 @@ footer{padding:30px 0 90px;text-align:center;color:var(--muted);font-size:.88rem
   .rv{opacity:1;transform:none}
 }
 </style>
+<style id="christmas-theme">
+/* Seasonal Christmas layer — removable without changing site content */
+:root{
+  --xmas-pine:#0b2b22;--xmas-pine-2:#123b2e;--xmas-red:#b8323c;
+  --xmas-red-bright:#e05252;--xmas-gold:#e8c778;--xmas-cream:#fff7e8;
+}
+html{scroll-behavior:smooth}
+.holiday-banner{
+  position:relative;z-index:30;display:flex;align-items:center;justify-content:center;
+  gap:10px;min-height:38px;padding:7px 14px;text-align:center;
+  color:#fff7e8;background:linear-gradient(100deg,#7e1e2a,#173e30 52%,#7e1e2a);
+  border-bottom:1px solid #e8c77866;font-size:.78rem;font-weight:800;letter-spacing:.045em
+}
+.holiday-banner .spark{color:#f3d78e}
+.holiday-snow{position:fixed;inset:0;z-index:25;pointer-events:none;overflow:hidden;opacity:.42}
+.holiday-snow:before,.holiday-snow:after{
+  content:"";position:absolute;inset:-100% 0 0;
+  background-image:radial-gradient(2px 2px at 20px 30px,#fff 98%,transparent),
+  radial-gradient(2px 2px at 90px 130px,#fff 98%,transparent),
+  radial-gradient(1.5px 1.5px at 160px 70px,#fff 98%,transparent),
+  radial-gradient(2px 2px at 240px 180px,#fff 98%,transparent);
+  background-size:280px 240px;animation:xmas-fall 22s linear infinite
+}
+.holiday-snow:after{background-size:390px 330px;opacity:.55;animation-duration:34s;animation-delay:-11s;transform:scale(1.1)}
+@keyframes xmas-fall{to{transform:translateY(100vh)}}
+:root{
+  --bg:#081d18;--bg2:#0d2a22;--card:#12352a;--card2:#194334;
+  --text:#fff7e8;--muted:#c2cbbd;--line:rgba(232,199,120,.19);
+  --brand:#e8c778;--brand2:#c7444b;--accent:#f0d99a;
+  --grad:linear-gradient(135deg,#e8c778,#c7444b);
+  --mint:#e8c778;--blue:#c7444b;--panel:#12352a
+}
+:root[data-theme="light"],:root[data-theme=light]{
+  --bg:#fffaf0;--bg2:#f5ead8;--card:#fffdf7;--card2:#f7eddf;
+  --text:#18352a;--muted:#58695e;--line:rgba(111,48,42,.16);
+  --brand:#9b2937;--brand2:#b58a38;--accent:#986d20;
+  --grad:linear-gradient(135deg,#a52e3b,#c49a45);
+  --mint:#9b2937;--blue:#b58a38;--panel:#fffdf7
+}
+body{background-color:var(--bg)}
+.holiday-banner a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+::selection{background:#c7444b;color:#fff}
+@media(prefers-reduced-motion:reduce){.holiday-snow:before,.holiday-snow:after{animation:none}.holiday-snow{display:none}html{scroll-behavior:auto}}
+</style>
 </head>
-<body>
+<body><div class="holiday-banner" role="note"><span class="spark">✦</span> Joyeux Noël · Bienvenue dans l’univers Obed Klein <span class="spark">✦</span></div><div class="holiday-snow" aria-hidden="true"></div>
 <a class="skip" href="#main">Aller au contenu</a>
 <div id="progress" aria-hidden="true"></div>
 
