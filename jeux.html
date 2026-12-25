@@ -111,7 +111,51 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted)}f
     ]
   }
 }</script>
-</head><body>
+<style id="christmas-theme">
+/* Seasonal Christmas layer — removable without changing site content */
+:root{
+  --xmas-pine:#0b2b22;--xmas-pine-2:#123b2e;--xmas-red:#b8323c;
+  --xmas-red-bright:#e05252;--xmas-gold:#e8c778;--xmas-cream:#fff7e8;
+}
+html{scroll-behavior:smooth}
+.holiday-banner{
+  position:relative;z-index:30;display:flex;align-items:center;justify-content:center;
+  gap:10px;min-height:38px;padding:7px 14px;text-align:center;
+  color:#fff7e8;background:linear-gradient(100deg,#7e1e2a,#173e30 52%,#7e1e2a);
+  border-bottom:1px solid #e8c77866;font-size:.78rem;font-weight:800;letter-spacing:.045em
+}
+.holiday-banner .spark{color:#f3d78e}
+.holiday-snow{position:fixed;inset:0;z-index:25;pointer-events:none;overflow:hidden;opacity:.42}
+.holiday-snow:before,.holiday-snow:after{
+  content:"";position:absolute;inset:-100% 0 0;
+  background-image:radial-gradient(2px 2px at 20px 30px,#fff 98%,transparent),
+  radial-gradient(2px 2px at 90px 130px,#fff 98%,transparent),
+  radial-gradient(1.5px 1.5px at 160px 70px,#fff 98%,transparent),
+  radial-gradient(2px 2px at 240px 180px,#fff 98%,transparent);
+  background-size:280px 240px;animation:xmas-fall 22s linear infinite
+}
+.holiday-snow:after{background-size:390px 330px;opacity:.55;animation-duration:34s;animation-delay:-11s;transform:scale(1.1)}
+@keyframes xmas-fall{to{transform:translateY(100vh)}}
+:root{
+  --bg:#081d18;--bg2:#0d2a22;--card:#12352a;--card2:#194334;
+  --text:#fff7e8;--muted:#c2cbbd;--line:rgba(232,199,120,.19);
+  --brand:#e8c778;--brand2:#c7444b;--accent:#f0d99a;
+  --grad:linear-gradient(135deg,#e8c778,#c7444b);
+  --mint:#e8c778;--blue:#c7444b;--panel:#12352a
+}
+:root[data-theme="light"],:root[data-theme=light]{
+  --bg:#fffaf0;--bg2:#f5ead8;--card:#fffdf7;--card2:#f7eddf;
+  --text:#18352a;--muted:#58695e;--line:rgba(111,48,42,.16);
+  --brand:#9b2937;--brand2:#b58a38;--accent:#986d20;
+  --grad:linear-gradient(135deg,#a52e3b,#c49a45);
+  --mint:#9b2937;--blue:#b58a38;--panel:#fffdf7
+}
+body{background-color:var(--bg)}
+.holiday-banner a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+::selection{background:#c7444b;color:#fff}
+@media(prefers-reduced-motion:reduce){.holiday-snow:before,.holiday-snow:after{animation:none}.holiday-snow{display:none}html{scroll-behavior:auto}}
+</style>
+</head><body><div class="holiday-banner" role="note"><span class="spark">✦</span> Joyeux Noël · Bienvenue dans l’univers Obed Klein <span class="spark">✦</span></div><div class="holiday-snow" aria-hidden="true"></div>
 <header><div class="wrap"><nav><a class="brand" href="/"><b>OH</b> Obed Hounon</a><div><a href="/">Portfolio</a><a href="#jeux">Mes jeux</a><a href="/en/games.html" lang="en" hreflang="en">EN</a></div></nav></div></header>
 <main class="wrap"><section class="hero"><span class="eyebrow">Création indépendante · Lomé, Togo</span><h1>Des idées deviennent des mondes jouables.</h1><p>Je conçois des jeux vidéo de simulation, de sport, de course et de construction. Voici les titres publiés sur Astrocade, avec un accès direct pour y jouer.</p><div class="stats"><div class="stat"><strong>15</strong> jeux publics</div><div class="stat"><strong>2 093</strong> parties comptabilisées*</div><div class="stat"><strong>1</strong> prototype privé</div></div></section>
 <section id="jeux"><div class="tools"><input id="search" type="search" placeholder="Rechercher un jeu…" aria-label="Rechercher un jeu"><div class="filters" role="group" aria-label="Filtrer par catégorie"><button type="button" data-filter="all" aria-pressed="true">Tous</button><button type="button" data-filter="Simulation" aria-pressed="false">Simulation</button><button type="button" data-filter="Sport" aria-pressed="false">Sport</button><button type="button" data-filter="Course" aria-pressed="false">Course</button><button type="button" data-filter="Construction" aria-pressed="false">Construction</button><button type="button" data-filter="Stratégie" aria-pressed="false">Stratégie</button><button type="button" data-filter="Jeu de société" aria-pressed="false">Jeu de société</button><button type="button" data-filter="Arcade" aria-pressed="false">Arcade</button><button type="button" data-filter="Action" aria-pressed="false">Action</button><button type="button" data-filter="Éducation" aria-pressed="false">Éducation</button></div></div><p id="count" aria-live="polite" style="color:var(--muted);margin:0 0 16px">15 jeux affichés</p><div class="grid" id="grid"><article class="game"><div class="art">🗳️</div><div class="info"><span class="type">Simulation politique</span><h2>Président — Destin d'une Nation</h2><p>Construis ton parcours politique et prends des décisions qui façonnent une nation.</p><div class="meta"><span>161 parties signalées</span><span>✓ Publié</span></div><a href="https://www.astrocade.com/games/pr%C3%A9sident-destin-dune-nation/01MA64HHD03HEYJ5AMER8N399Q" target="_blank" rel="noopener">Jouer sur Astrocade ↗</a></div></article>
